@@ -27,3 +27,13 @@
 - The scope is the first hands-on sequence: gathering, workbench, tools, a physically blocked log, guarded blueprint, bridge repair, copper smelting, lumber-worker delivery, quarry guardian. Do not describe this slice as a completed long-form RPG.
 - Prefer improving first-minute feel and visible changes over adding more resource types or menu-only upgrades.
 - Run node tests/mosswood.cjs and syntax-check its JS before updates. Bump version.json and index.html asset version queries together.
+
+
+## Overpass — original PC reference study
+- Fourth game: docs/overpass/. Stable URL https://banana268.github.io/ember-island/overpass/ . Preserve other games and saves.
+- User explicitly requires ORIGINAL PC Crazyracing KartRider only. Exclude Rush+ and KartRider: Drift footage, mechanics and numerical references.
+- Use original-PC Golden Knight 9 / very fast footage as a consistent comparison; authored approximations must never be reported as extracted engine constants or exact reproduction.
+- Keep research.html observations, sources, assumptions and unimplemented techniques accurate. Update it when physics change.
+- All visuals are authored geometry. No copied original models, textures or BGM. Retain bundled Three.js r160 MIT license.
+- Physics uses fixed 120 Hz, separate body/velocity headings, input edges, two boost slots, sequential gates. Key is overpass-best-v1; practice must not overwrite records.
+- Run node tests/overpass.cjs, syntax checks and browser visual/key checks. Bump version and cache queries together; verify Pages deployment before calling it live.
