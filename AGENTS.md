@@ -8,3 +8,12 @@
 - Bump docs/version.json and index.html stylesheet/script version queries together when changing game assets.
 - Check JavaScript syntax and relevant gameplay behavior, then verify Pages deployment before claiming that updates are live.
 - Do not add credentials to deployment. Branch-based Pages deployment needs no stored token.
+
+## The Quiet Blue / 심해 인양선
+
+- A second standalone game lives in docs/deepsea/. Keep the original Ember Island game and its save key intact.
+- Public URL: https://banana268.github.io/ember-island/deepsea/ . Preserve this URL for updates.
+- deepsea/core.js owns simulation and progression; deepsea/game.js owns canvas rendering and UI. Keep world objects bounded and cull drawing outside the viewport. Use cached sprites and background; cap canvas device-pixel ratio.
+- Separate browser save key: quiet-blue-save-v1. Keep version 1 saves compatible.
+- Update docs/deepsea/version.json and its index.html CSS/script version queries together when assets change.
+- Run node tests/deepsea.cjs and syntax-check core.js and game.js before updating. Tests cover cargo, economy, combat, pressure, save imports, long simulation and progression.
