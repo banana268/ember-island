@@ -17,3 +17,13 @@
 - Separate browser save key: quiet-blue-save-v1. Keep version 1 saves compatible.
 - Update docs/deepsea/version.json and its index.html CSS/script version queries together when assets change.
 - Run node tests/deepsea.cjs and syntax-check core.js and game.js before updating. Tests cover cargo, economy, combat, pressure, save imports, long simulation and progression.
+
+## Mosswood / 모스우드 · 첫 개척
+
+- The third game is a focused first-clearing playable slice at docs/mosswood/. Its stable URL is https://banana268.github.io/ember-island/mosswood/ . Preserve the other games and their saves.
+- Own browser save key: mosswood-first-clearing-v1. Preserve compatible version 1 imports.
+- core.js implements the deterministic small-world systems; game.js handles rendering and UI. World has 66 resource nodes and at most 8 initial enemies. Cache the terrain and cull off-screen objects.
+- Art uses Kenney Tiny Town and Tiny Dungeon CC0 sprites embedded unchanged in assets.js. Keep CREDITS.md and do not copy commercial game art.
+- The scope is the first hands-on sequence: gathering, workbench, tools, a physically blocked log, guarded blueprint, bridge repair, copper smelting, lumber-worker delivery, quarry guardian. Do not describe this slice as a completed long-form RPG.
+- Prefer improving first-minute feel and visible changes over adding more resource types or menu-only upgrades.
+- Run node tests/mosswood.cjs and syntax-check its JS before updates. Bump version.json and index.html asset version queries together.
